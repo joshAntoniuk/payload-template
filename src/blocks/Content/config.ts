@@ -65,7 +65,13 @@ const columnFields: Field[] = [
 
 export const Content: Block = {
   slug: 'content',
-  interfaceName: 'ContentBlock',
+  admin: {
+    components: {
+      Block: {
+        path: '@/app/(payload)/admin/overrides/ContentBlockOverride#default',
+      },
+    },
+  },
   fields: [
     {
       name: 'columns',

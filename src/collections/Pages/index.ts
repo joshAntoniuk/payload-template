@@ -37,6 +37,16 @@ export const Pages: CollectionConfig<'pages'> = {
     slug: true,
   },
   admin: {
+    // components: {
+    //   Description: '@/app/(payload)/admin/overrides/Description#MyDescriptionComponent',
+    //   // views: {
+    //   //   edit: {
+    //   //     default: {
+    //   //       Component: '@/app/(payload)/admin/overrides/Description#MyDescriptionComponent',
+    //   //     },
+    //   //   },
+    //   // },
+    // },
     defaultColumns: ['title', 'slug', 'updatedAt'],
     livePreview: {
       url: ({ data, req }) => {
